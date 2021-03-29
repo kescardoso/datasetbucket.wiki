@@ -122,34 +122,6 @@ Download datasetbucket project folders to your environment and follow the instru
     
     If you use `python3 app.py` and open the 5000 port from the command line, and you further need to stop the port to commit changes or use your terminal, in the vscode terminal window type `ctrl+c` to stop running the port and commit changes.
 
-## Heroku Deployment
-
-1. Fulfil all Heroku requirements by freezing your dependencies and creating a Procfile:
-
-    On the terminal (vscode):
-
-    `pip3 freeze > requirements.txt`
-
-    `echo web: python app.py > Procfile`
-
-    Commit and push your changes.
-
-2. Open your Heroku Dashboard and create a new app. Name your app and choose your region.
-
-3. Connect your heroku app to your git repository, by going to:
-
-    - "Deploy" Menu > "Deployment method" > Click: "Connect to GitHub"
-
-    - "Connect to GitHub" > search your repo from the dropdown, and connect
-
-    - Choose a branch to deploy your changes
-
-4. Add your Config Vars to Heroku.
-
-    Navigate to the settings menu, and then to Config Vars session, and enter here the sensitive information from your env.py file.
-
-5. Connect your GitHub Repo
-
 ## Connect MongoDB with Flask via flask-pymongo
 
 Flask-PyMongo is a 3rd-party library that helps connect the MongoDB database and the datasetbucket application by using a database url. On the vscode terminal, install:
