@@ -12,20 +12,10 @@ For more complete instructions on how to use the Kaggle API, go to https://www.k
 
 ## Libraires you might need to install
 
-`pip install os`
-
-`pip install time`
-
-`pip install sys`
-
-`pip install json`
-
-`pip install csv`
-
 `pip install reportlab`
-
-`pip install numpy`
 
 `pip install statistics`
 
-`pip install sklearn.linear_model`
+`pip install sklearn`
+
+`pip install numpy`
